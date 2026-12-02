@@ -3,6 +3,7 @@ message: "If you use this benchmark, please cite the paper below and the origina
 title: "miRNA target-site perturbation benchmark"
 type: software
 license: Apache-2.0
+repository-code: "https://github.com/YihangHu2004/mirna-perturbation-benchmark"
 authors:
   - family-names: Hu
     given-names: Yihang
