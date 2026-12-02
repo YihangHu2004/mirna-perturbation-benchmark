@@ -1,0 +1,9 @@
+{
+  "source": "miSFIT",
+  "citation": "miSFIT",
+  "license": "CC BY 4.0",
+  "original_filename": "MISFIT_SNV_69_RAW.csv",
+  "processing_script": "authoritative project processing",
+  "processing_description": "Minimal processed benchmark input copied without unrelated raw sequencing files. Modified / processed from CC BY 4.0 source data.",
+  "output_sha256": "579bc821a002d9afe609f5643e28690cec2dff4509cd4a1580c45c835179d99f"
+}

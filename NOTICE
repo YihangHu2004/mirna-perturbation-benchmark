@@ -1,0 +1,19 @@
+miRNA perturbation benchmark reproducibility package
+
+Project-authored code in this distribution is designated Apache-2.0.
+
+Copyright 2026 Yihang Hu
+
+This NOTICE does not assert ownership for third-party data, software, model weights, checkpoints, or trademarks. Apache-2.0 does not alter their separate terms.
+
+Bundled data notices
+--------------------
+miSFIT processed benchmark input: CC BY 4.0. Source attribution and processing metadata are retained in `data/misfit/MISFIT_SNV_69_RAW.csv.metadata.json`.
+
+Hall processed benchmark input: CC BY 4.0. Source attribution and processing metadata are retained in `data/hall/HALL_COGNATE_SEQUENCE_INPUT_REGISTRY.csv.metadata.json`.
+
+miRVerified raw data and frozen R3 row-level data are not distributed. Their access is `DOWNLOAD_AND_REBUILD_ONLY` under source-provider terms.
+
+External software and model assets
+----------------------------------
+Third-party tools, source repositories, model weights, and checkpoints are not bundled unless explicitly identified as processed data above. See `THIRD_PARTY_NOTICES.md`, `external_assets/model_asset_registry.csv`, and `benchmark_spec/model_registry.csv`. Manakov checkpoint information is limited to allowed identity and runtime metadata; no checkpoint is included.

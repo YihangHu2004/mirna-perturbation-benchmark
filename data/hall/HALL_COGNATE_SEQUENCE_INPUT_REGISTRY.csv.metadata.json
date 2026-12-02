@@ -1,0 +1,9 @@
+{
+  "source": "Hall et al. 2025",
+  "citation": "Hall et al. 2025",
+  "license": "CC BY 4.0",
+  "original_filename": "HALL_COGNATE_SEQUENCE_INPUT_REGISTRY.csv",
+  "processing_script": "authoritative project processing",
+  "processing_description": "Minimal processed benchmark input copied without unrelated raw sequencing files. Modified / processed from CC BY 4.0 source data.",
+  "output_sha256": "1c37573845b4595ed4e63012f8057b1908f703c8a35d56ae411b94976837a57a"
+}

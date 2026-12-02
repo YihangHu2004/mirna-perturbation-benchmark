@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite the paper below and the original data resources and predictors."
+title: "miRNA target-site perturbation benchmark"
+type: software
+license: Apache-2.0
+authors:
+  - family-names: Hu
+    given-names: Yihang
+  # add co-authors here
+version: 1.0.0
+date-released: 2026-12-02
+preferred-citation:
+  type: article
+  title: "Simple References Explain Much of the Apparent Performance of miRNA Target-Site Predictors under Sequence Perturbation"
+  authors:
+    - family-names: Hu
+      given-names: Yihang
+    # add co-authors here
+  journal: "IEEE Transactions on Computational Biology and Bioinformatics"
+  status: submitted

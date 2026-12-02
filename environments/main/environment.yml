@@ -1,0 +1,4 @@
+name: mirna-perturb-main
+dependencies:
+  - python=3.12
+  - pip
