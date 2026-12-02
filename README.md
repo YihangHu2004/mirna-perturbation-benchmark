@@ -1,5 +1,7 @@
 # miRNA target-site perturbation benchmark
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24747042.svg)](https://doi.org/10.5281/zenodo.24747042)
+
 Code and frozen results for:
 
 > *Simple References Explain Much of the Apparent Performance of miRNA Target-Site Predictors under Sequence Perturbation.* Submitted to IEEE Transactions on Computational Biology and Bioinformatics.
@@ -66,4 +68,4 @@ See `DATA_LICENSES.md` and `THIRD_PARTY_NOTICES.md` for details.
 
 ## Citation
 
-Please cite the paper (see `CITATION.cff`) and the original data resources and predictors listed in it.
+Please cite the paper (see `CITATION.cff`) and the original data resources and predictors listed in it. The archived code is on Zenodo: version 1.0.0 is [10.5281/zenodo.24747042](https://doi.org/10.5281/zenodo.24747042), and [10.5281/zenodo.24747041](https://doi.org/10.5281/zenodo.24747041) always resolves to the latest version.

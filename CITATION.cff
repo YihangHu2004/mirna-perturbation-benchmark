@@ -4,6 +4,11 @@ title: "miRNA target-site perturbation benchmark"
 type: software
 license: Apache-2.0
 repository-code: "https://github.com/YihangHu2004/mirna-perturbation-benchmark"
+doi: 10.5281/zenodo.24747041
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24747042
+    description: "Version 1.0.0"
 authors:
   - family-names: Hu
     given-names: Yihang
