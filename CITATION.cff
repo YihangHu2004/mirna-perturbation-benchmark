@@ -13,11 +13,11 @@ authors:
   - family-names: Hu
     given-names: Yihang
   # add co-authors here
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-12-02
 preferred-citation:
   type: article
-  title: "Simple References Explain Much of the Apparent Performance of miRNA Target-Site Predictors under Sequence Perturbation"
+  title: "Do miRNA Target-Site Predictors Capture the Functional Effects of Sequence Perturbation? A Reference-Controlled Benchmark"
   authors:
     - family-names: Hu
       given-names: Yihang

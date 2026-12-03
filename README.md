@@ -4,7 +4,7 @@
 
 Code and frozen results for:
 
-> *Simple References Explain Much of the Apparent Performance of miRNA Target-Site Predictors under Sequence Perturbation.* Submitted to IEEE Transactions on Computational Biology and Bioinformatics.
+> *Do miRNA Target-Site Predictors Capture the Functional Effects of Sequence Perturbation? A Reference-Controlled Benchmark.* Submitted to IEEE Transactions on Computational Biology and Bioinformatics.
 
 The benchmark asks how a predictor's score changes between a wild-type (WT) miRNA target site and a mutant (MUT) site, ΔS = S(WT) − S(MUT). It compares that change with measured functional effects in three experimental resources:
 
@@ -22,6 +22,7 @@ Seven predictors are evaluated: RNAduplex, RNAhybrid, miRanda, miRBind2, the Man
 pip install -r requirements.txt
 python3 scripts/build_paper_numbers.py   # reads frozen/, writes results/PAPER_NUMBERS.csv (719 rows)
 python3 scripts/verify.py                # compares with expected/PAPER_NUMBERS.csv
+python3 scripts/pairing_loss_reference.py   # post hoc pairing-loss reference (Task 1), checked against expected/
 ```
 
 The run takes a few minutes on a laptop, mostly for the bootstraps (B = 10,000 with fixed seeds). Each row of `PAPER_NUMBERS.csv` records a value, its n and 95% CI, the source file, and that file's SHA-256 hash.
@@ -34,14 +35,28 @@ The run takes a few minutes on a laptop, mostly for the bootstraps (B = 10,000 w
 | `scripts/build_paper_numbers.py` | The single script that computes every reported value: metrics, simple references, ceilings, bootstraps, Somers' D and Youden's J. |
 | `scripts/verify.py` | Checks that a regenerated table matches the frozen one. |
 | `expected/PAPER_NUMBERS.csv` | Frozen results used in the paper. |
+| `scripts/pairing_loss_reference.py` | The post hoc pairing-loss reference for Task 1 and its paired contrasts with the predictors (added in v1.0.1). |
+| `expected/PAIRING_LOSS_*.csv` | Frozen pairing-loss reference values and contrasts used in the paper. |
+| `frozen/pairing_loss_reference/` | Per-record complementarity counts (no sequences) that the pairing-loss reference uses. |
 | `expected/PAPER_NUMBERS_unpadded.csv` | TargetScanCNN without end padding (Supplementary Section S3). |
 | `scoring/targetscancnn/` | TargetScanCNN scoring, including the padded main run and the unpadded sensitivity run. |
+| `scoring/pairing_loss_reference/` | Recomputes the complementarity counts from a locally rebuilt miRVerified cohort. |
 | `scoring/overlap_audit/` | Training-data overlap audit (Supplementary Section S2). |
 | `scoring/original_runs/` | The scripts that produced the frozen scores for the other predictors, plus the miSFIT shortcut audit and the Hall pair construction. Folder names follow the original work directories. |
 | `data/misfit/`, `data/hall/` | Processed miSFIT and Hall inputs (CC BY 4.0, with attribution metadata). |
 | `data/mirverified/` | Instructions and scripts to obtain miRVerified and rebuild the 1,895-record cohort. No miRVerified sequences are redistributed. |
 | `environments/` | Runtime specifications. Supplementary Table S1 of the paper lists the exact versions, commits and checkpoint hashes. |
 | `external_assets/` | Registries of third-party data and model assets with their sources. |
+
+## Pairing-loss reference (post hoc)
+
+The pairing-loss reference was defined after the predictor results were known, so the paper reports it as a secondary reference rather than a pre-specified endpoint. For a miRNA and a site it counts complementary positions in the best ungapped alignment, using Watson–Crick pairs only (primary) or Watson–Crick plus G·U pairs. It then calls WT stronger when the mutation lowers the count. It uses no thermodynamics and no learned parameters.
+
+`scripts/pairing_loss_reference.py` needs only `frozen/`. To recompute the counts themselves, rebuild the miRVerified cohort (see `data/mirverified/README_ACQUIRE_DATA.md`) and run:
+
+```bash
+python3 scoring/pairing_loss_reference/compute_pairing_counts.py   # compares with frozen/pairing_loss_reference/pairing_counts.csv
+```
 
 ## Re-scoring the predictors (full replay)
 
@@ -65,6 +80,11 @@ Scripts under `scoring/` read inputs from the directory given by the `MIRNA_PROJ
 - **Model weights:** not included.
 
 See `DATA_LICENSES.md` and `THIRD_PARTY_NOTICES.md` for details.
+
+## Changes
+
+- **v1.0.1:** added the post hoc pairing-loss reference for Task 1 (scripts, per-record counts, expected values) and updated the paper title. No existing number changed.
+- **v1.0.0:** initial release.
 
 ## Citation
 
