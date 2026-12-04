@@ -1,0 +1,173 @@
+key,value,n,ci_low,ci_high,note
+spec.auc.overall.RNAduplex,0.7732448041242103,5040,0.7350413937446238,0.808303602435188,"AUC of |dS|, determinate vs indeterminate pairs; site-node bootstrap B=10000 seed 26120301"
+spec.auc.seed.RNAduplex,0.7754197488694377,4536,0.7316464909424676,0.8154920108177777,"AUC of |dS|, determinate vs indeterminate pairs; site-node bootstrap B=10000 seed 26120301"
+spec.auc.3p.RNAduplex,0.616469312121486,336,0.5153807020021233,0.7117603960330227,"AUC of |dS|, determinate vs indeterminate pairs; site-node bootstrap B=10000 seed 26120301"
+spec.auc.offset.RNAduplex,0.6989007724301842,168,0.5567629793516607,0.8256505727101473,"AUC of |dS|, determinate vs indeterminate pairs; site-node bootstrap B=10000 seed 26120301"
+spec.auc.overall.RNAhybrid,0.7712112361570048,5040,0.7349789330920524,0.8051399175358714,"AUC of |dS|, determinate vs indeterminate pairs; site-node bootstrap B=10000 seed 26120301"
+spec.auc.seed.RNAhybrid,0.7721855955349878,4536,0.7302904702355314,0.8107525855977422,"AUC of |dS|, determinate vs indeterminate pairs; site-node bootstrap B=10000 seed 26120301"
+spec.auc.3p.RNAhybrid,0.7477176172828347,336,0.6213749591260405,0.8578286848196122,"AUC of |dS|, determinate vs indeterminate pairs; site-node bootstrap B=10000 seed 26120301"
+spec.auc.offset.RNAhybrid,0.6508467023172906,168,0.5034703801945181,0.7876198875751115,"AUC of |dS|, determinate vs indeterminate pairs; site-node bootstrap B=10000 seed 26120301"
+spec.auc.overall.miRanda,0.7889901310331955,5040,0.7518467624608527,0.8226864647466867,"AUC of |dS|, determinate vs indeterminate pairs; site-node bootstrap B=10000 seed 26120301"
+spec.auc.seed.miRanda,0.8061896390509211,4536,0.7692809523363793,0.8401901383220017,"AUC of |dS|, determinate vs indeterminate pairs; site-node bootstrap B=10000 seed 26120301"
+spec.auc.3p.miRanda,0.800235017626322,336,0.6599344075886227,0.9091988092296528,"AUC of |dS|, determinate vs indeterminate pairs; site-node bootstrap B=10000 seed 26120301"
+spec.auc.offset.miRanda,0.6948900772430184,168,0.5507441533562223,0.8213572160421545,"AUC of |dS|, determinate vs indeterminate pairs; site-node bootstrap B=10000 seed 26120301"
+spec.auc.overall.miRBind2,0.7138768681994774,5040,0.6669029969327254,0.7576871130631577,"AUC of |dS|, determinate vs indeterminate pairs; site-node bootstrap B=10000 seed 26120301"
+spec.auc.seed.miRBind2,0.7118830044404821,4536,0.659675977158414,0.7606722155135429,"AUC of |dS|, determinate vs indeterminate pairs; site-node bootstrap B=10000 seed 26120301"
+spec.auc.3p.miRBind2,0.5136039049082527,336,0.39484281509071245,0.6464588873556835,"AUC of |dS|, determinate vs indeterminate pairs; site-node bootstrap B=10000 seed 26120301"
+spec.auc.offset.miRBind2,0.5953654188948306,168,0.4432669745920803,0.7408994993493347,"AUC of |dS|, determinate vs indeterminate pairs; site-node bootstrap B=10000 seed 26120301"
+spec.auc.overall.Manakov,0.4701597906787043,5040,0.4252217867642323,0.5205747229997847,"AUC of |dS|, determinate vs indeterminate pairs; site-node bootstrap B=10000 seed 26120301"
+spec.auc.seed.Manakov,0.46733469523943916,4536,0.42010245960244796,0.5215911542389112,"AUC of |dS|, determinate vs indeterminate pairs; site-node bootstrap B=10000 seed 26120301"
+spec.auc.3p.Manakov,0.39392569827352436,336,0.25673666918197213,0.5486338676133887,"AUC of |dS|, determinate vs indeterminate pairs; site-node bootstrap B=10000 seed 26120301"
+spec.auc.offset.Manakov,0.3434343434343434,168,0.2051969029652567,0.4892687858312858,"AUC of |dS|, determinate vs indeterminate pairs; site-node bootstrap B=10000 seed 26120301"
+spec.auc.overall.Mimosa,0.5128019622143262,5040,0.44555275446528403,0.5825498816016805,"AUC of |dS|, determinate vs indeterminate pairs; site-node bootstrap B=10000 seed 26120301"
+spec.auc.seed.Mimosa,0.5141286988081782,4536,0.44060776548299213,0.5886465007447085,"AUC of |dS|, determinate vs indeterminate pairs; site-node bootstrap B=10000 seed 26120301"
+spec.auc.3p.Mimosa,0.5281117237638977,336,0.3984872791603504,0.6601321939424484,"AUC of |dS|, determinate vs indeterminate pairs; site-node bootstrap B=10000 seed 26120301"
+spec.auc.offset.Mimosa,0.3908942364824718,168,0.23685197480818812,0.5562838203463202,"AUC of |dS|, determinate vs indeterminate pairs; site-node bootstrap B=10000 seed 26120301"
+spec.auc.overall.TargetScanCNN,0.7332694830220243,5040,0.6917265626708476,0.772535417430855,"AUC of |dS|, determinate vs indeterminate pairs; site-node bootstrap B=10000 seed 26120301"
+spec.auc.seed.TargetScanCNN,0.7488409510834803,4536,0.7051135822905179,0.7899392650767096,"AUC of |dS|, determinate vs indeterminate pairs; site-node bootstrap B=10000 seed 26120301"
+spec.auc.3p.TargetScanCNN,0.5817138208442556,336,0.439499707809184,0.7193543435590188,"AUC of |dS|, determinate vs indeterminate pairs; site-node bootstrap B=10000 seed 26120301"
+spec.auc.offset.TargetScanCNN,0.6363636363636364,168,0.48748962625288567,0.7717879646861793,"AUC of |dS|, determinate vs indeterminate pairs; site-node bootstrap B=10000 seed 26120301"
+spec.auc.overall.dP_wc,0.6517383889933498,5040,0.6056658329543995,0.6978499065483874,"AUC of |dS|, determinate vs indeterminate pairs; site-node bootstrap B=10000 seed 26120301"
+spec.auc.seed.dP_wc,0.6404148494364004,4536,0.5889717226306077,0.691923652125665,"AUC of |dS|, determinate vs indeterminate pairs; site-node bootstrap B=10000 seed 26120301"
+spec.auc.3p.dP_wc,0.8079182861791557,336,0.674718871103955,0.9092429247922198,"AUC of |dS|, determinate vs indeterminate pairs; site-node bootstrap B=10000 seed 26120301"
+spec.auc.offset.dP_wc,0.7587641117052881,168,0.6154726932618897,0.8778442095522553,"AUC of |dS|, determinate vs indeterminate pairs; site-node bootstrap B=10000 seed 26120301"
+spec.auc.overall.dSPR,0.722982828464378,5040,0.6820180067995946,0.7625644259692469,"AUC of |dS|, determinate vs indeterminate pairs; site-node bootstrap B=10000 seed 26120301"
+spec.auc.seed.dSPR,0.7153231581626665,4536,0.6702552705119796,0.7593734915813037,"AUC of |dS|, determinate vs indeterminate pairs; site-node bootstrap B=10000 seed 26120301"
+spec.auc.3p.dSPR,0.8079182861791557,336,0.674718871103955,0.9092429247922198,"AUC of |dS|, determinate vs indeterminate pairs; site-node bootstrap B=10000 seed 26120301"
+spec.auc.offset.dSPR,0.7587641117052881,168,0.6154726932618897,0.8778442095522553,"AUC of |dS|, determinate vs indeterminate pairs; site-node bootstrap B=10000 seed 26120301"
+hall.ba.sameC.RNAduplex,0.8556677855076373,2640,0.8209353473202138,0.8871076823159297,site-node bootstrap
+hall.ba.sameC.RNAhybrid,0.848109124174055,2640,0.8132510270429795,0.8802697774464657,site-node bootstrap
+hall.ba.sameC.miRanda,0.8315141359590645,2640,0.7936214050026967,0.8643811735327339,site-node bootstrap
+hall.ba.sameC.miRBind2,0.765134183099103,2640,0.7194892575181916,0.8060655584086899,site-node bootstrap
+hall.ba.sameC.Manakov,0.8423826297777708,2640,0.8037670637178942,0.8749855498957213,site-node bootstrap
+hall.ba.sameC.Mimosa,0.597615848460167,2640,0.542034043374586,0.651116797620606,site-node bootstrap
+hall.ba.sameC.TargetScanCNN,0.6253162411785356,2640,0.5721487569912813,0.6731968765351751,site-node bootstrap
+hall.ba.sameC.dP_wc,0.6131918613398077,2640,0.5423158427614209,0.6847594074129001,site-node bootstrap
+hall.ba.sameC.dP_wcgu,0.6661781464592228,2640,0.5988864781240224,0.7329116177178306,site-node bootstrap
+hall.ba.sameC.dSPR,0.6131918613398077,2640,0.5423158427614209,0.6847594074129001,site-node bootstrap
+hall.ba.sameC.seed.RNAduplex,0.8440086997620784,2239,0.8024998429236561,0.8810560673949227,site-node bootstrap
+hall.ba.sameC.seed.RNAhybrid,0.8355736956365005,2239,0.7941162314010705,0.8727531397510467,site-node bootstrap
+hall.ba.sameC.seed.miRanda,0.8329241134013186,2239,0.7895787918675752,0.8694567464990208,site-node bootstrap
+hall.ba.sameC.seed.miRBind2,0.7497216236351547,2239,0.6958744423398522,0.7979466269362675,site-node bootstrap
+hall.ba.sameC.seed.Manakov,0.8410474962148825,2239,0.7946809610666492,0.8794162228141807,site-node bootstrap
+hall.ba.sameC.seed.Mimosa,0.5695840776730139,2239,0.505077877556503,0.6304930176295209,site-node bootstrap
+hall.ba.sameC.seed.TargetScanCNN,0.7098284881159327,2239,0.6534149103181464,0.7622119817580941,site-node bootstrap
+hall.ba.sameC.seed.dP_wc,0.5609359854523316,2239,0.4780244414461031,0.6450102019423376,site-node bootstrap
+hall.ba.sameC.seed.dP_wcgu,0.6250690934142962,2239,0.5467369350649165,0.7023352407151306,site-node bootstrap
+hall.ba.sameC.seed.dSPR,0.5609359854523316,2239,0.4780244414461031,0.6450102019423376,site-node bootstrap
+hall.ba.sameC.3p.RNAduplex,0.9911504424778761,299,0.9642857142857143,1.0,site-node bootstrap
+hall.ba.sameC.3p.RNAhybrid,0.9911504424778761,299,0.9642857142857143,1.0,site-node bootstrap
+hall.ba.sameC.3p.miRanda,0.9185697973165858,299,0.8646385572769778,0.9627332831419787,site-node bootstrap
+hall.ba.sameC.3p.miRBind2,0.9911504424778761,299,0.9642857142857143,1.0,site-node bootstrap
+hall.ba.sameC.3p.Manakov,0.9193548387096775,299,0.8648627400985892,0.9613405174560486,site-node bootstrap
+hall.ba.sameC.3p.Mimosa,0.7949138833380911,299,0.7340599821899242,0.8536585365853658,site-node bootstrap
+hall.ba.sameC.3p.TargetScanCNN,0.08502236178513654,299,0.030533519599527683,0.15532903381630384,site-node bootstrap
+hall.ba.sameC.3p.dP_wc,0.9803977543058331,299,0.9467914339403574,1.0,site-node bootstrap
+hall.ba.sameC.3p.dP_wcgu,0.9688600247406984,299,0.9200953721075672,0.9969706042460533,site-node bootstrap
+hall.ba.sameC.3p.dSPR,0.9803977543058331,299,0.9467914339403574,1.0,site-node bootstrap
+hall.ba.sameC.offset.RNAduplex,0.5,102,0.5,0.5,site-node bootstrap
+hall.ba.sameC.offset.RNAhybrid,0.49295774647887325,102,0.4583333333333333,0.5,site-node bootstrap
+hall.ba.sameC.offset.miRanda,0.4266242616992276,102,0.31756756756756754,0.5440506329113923,site-node bootstrap
+hall.ba.sameC.offset.miRBind2,0.6015447523852794,102,0.48026264311012273,0.7121212121212122,site-node bootstrap
+hall.ba.sameC.offset.Manakov,0.48796001817355744,102,0.42063492063492064,0.5699526491499136,site-node bootstrap
+hall.ba.sameC.offset.Mimosa,0.6917310313493867,102,0.518516081871345,0.8493004914385452,site-node bootstrap
+hall.ba.sameC.offset.TargetScanCNN,0.5452067242162653,102,0.4287913181373757,0.6418047102151577,site-node bootstrap
+hall.ba.sameC.offset.dP_wc,0.49704679691049525,102,0.415621698943662,0.6018725170954087,site-node bootstrap
+hall.ba.sameC.offset.dP_wcgu,0.48796001817355744,102,0.42142857142857143,0.5714285714285714,site-node bootstrap
+hall.ba.sameC.offset.dSPR,0.49704679691049525,102,0.415621698943662,0.6018725170954087,site-node bootstrap
+hall.ba.seed.RNAduplex,0.8968085106382979,3431,0.8686358864414088,0.9209845154116315,site-node bootstrap
+hall.ba.seed.RNAhybrid,0.892674081237911,3431,0.8638033830571952,0.9178634363376701,site-node bootstrap
+hall.ba.seed.miRanda,0.878030303030303,3431,0.8473444794981995,0.9039923144194831,site-node bootstrap
+hall.ba.seed.miRBind2,0.8263136686009027,3431,0.7872901490100149,0.8603499633121676,site-node bootstrap
+hall.ba.seed.Manakov,0.8843891038039975,3431,0.8515817689861999,0.9127026072534675,site-node bootstrap
+hall.ba.seed.Mimosa,0.5879513217279175,3431,0.528830427832329,0.6433448210811477,site-node bootstrap
+hall.ba.seed.TargetScanCNN,0.7890473887814313,3431,0.744493820387929,0.8310870301591957,site-node bootstrap
+hall.ba.seed.dP_wc,0.598585589941973,3431,0.5202199105486103,0.6760397131211491,site-node bootstrap
+hall.ba.seed.dP_wcgu,0.6875161186331399,3431,0.6210004072322095,0.7523615964174534,site-node bootstrap
+hall.ba.seed.dSPR,0.6970543197936815,3431,0.6324692059285503,0.7595707379133441,site-node bootstrap
+hall.ba.3p.RNAduplex,0.9911504424778761,299,0.9642857142857143,1.0,site-node bootstrap
+hall.ba.3p.RNAhybrid,0.9911504424778761,299,0.9642857142857143,1.0,site-node bootstrap
+hall.ba.3p.miRanda,0.9185697973165858,299,0.8646385572769778,0.9627332831419787,site-node bootstrap
+hall.ba.3p.miRBind2,0.9911504424778761,299,0.9642857142857143,1.0,site-node bootstrap
+hall.ba.3p.Manakov,0.9193548387096775,299,0.8648627400985892,0.9613405174560486,site-node bootstrap
+hall.ba.3p.Mimosa,0.7949138833380911,299,0.7340599821899242,0.8536585365853658,site-node bootstrap
+hall.ba.3p.TargetScanCNN,0.08502236178513654,299,0.030533519599527683,0.15532903381630384,site-node bootstrap
+hall.ba.3p.dP_wc,0.9803977543058331,299,0.9467914339403574,1.0,site-node bootstrap
+hall.ba.3p.dP_wcgu,0.9688600247406984,299,0.9200953721075672,0.9969706042460533,site-node bootstrap
+hall.ba.3p.dSPR,0.9803977543058331,299,0.9467914339403574,1.0,site-node bootstrap
+hall.ba.offset.RNAduplex,0.5,102,0.5,0.5,site-node bootstrap
+hall.ba.offset.RNAhybrid,0.49295774647887325,102,0.4583333333333333,0.5,site-node bootstrap
+hall.ba.offset.miRanda,0.4266242616992276,102,0.31756756756756754,0.5440506329113923,site-node bootstrap
+hall.ba.offset.miRBind2,0.6015447523852794,102,0.48026264311012273,0.7121212121212122,site-node bootstrap
+hall.ba.offset.Manakov,0.48796001817355744,102,0.42063492063492064,0.5699526491499136,site-node bootstrap
+hall.ba.offset.Mimosa,0.6917310313493867,102,0.518516081871345,0.8493004914385452,site-node bootstrap
+hall.ba.offset.TargetScanCNN,0.5452067242162653,102,0.4287913181373757,0.6418047102151577,site-node bootstrap
+hall.ba.offset.dP_wc,0.49704679691049525,102,0.415621698943662,0.6018725170954087,site-node bootstrap
+hall.ba.offset.dP_wcgu,0.48796001817355744,102,0.42142857142857143,0.5714285714285714,site-node bootstrap
+hall.ba.offset.dSPR,0.49704679691049525,102,0.415621698943662,0.6018725170954087,site-node bootstrap
+hall.ba.overall.RNAduplex,0.897828317373461,3832,0.8732400782367873,0.9193613224048803,site-node bootstrap
+hall.ba.overall.RNAhybrid,0.893950156091059,3832,0.8687675028663897,0.9160757522802924,site-node bootstrap
+hall.ba.overall.miRanda,0.871276395173454,3832,0.8431491272930747,0.8958832083187729,site-node bootstrap
+hall.ba.overall.miRBind2,0.83177790346908,3832,0.7970545627535708,0.8624376023423368,site-node bootstrap
+hall.ba.overall.Manakov,0.879703558525378,3832,0.8510268334230899,0.9042897699620284,site-node bootstrap
+hall.ba.overall.Mimosa,0.6021179715177662,3832,0.5496044580928925,0.6508873035254619,site-node bootstrap
+hall.ba.overall.TargetScanCNN,0.7235829036444632,3832,0.6812800529404547,0.7631447632249202,site-node bootstrap
+hall.ba.overall.dP_wc,0.631398746886948,3832,0.5620016968966237,0.7002861842021617,site-node bootstrap
+hall.ba.overall.dP_wcgu,0.7086643691465853,3832,0.6496003177597861,0.7669138226868946,site-node bootstrap
+hall.ba.overall.dSPR,0.7198006550562981,3832,0.6629041999206049,0.7749211317003254,site-node bootstrap
+hall.contrast.sameC.pairref_wc_minus_learned,-0.19056654509862914,2640,-0.2728402269834472,-0.10898886064209397,PRIMARY
+hall.contrast.sameC.pairref_wcgu_minus_learned,-0.13758025997921408,2640,-0.21639374303468012,-0.060843579847726544,secondary
+hall.contrast.sameC.classic_minus_pairref_wc,0.23190515387377786,2640,0.15502405299568314,0.30909821819710603,secondary
+hall.contrast.sameC.pairref_wc_minus_Manakov,-0.22919076843796304,2640,-0.3106143692055148,-0.1495542245001698,secondary
+hall.contrast.sameC.pairref_wc_minus_miRBind2,-0.15194232175929523,2640,-0.2403210323333052,-0.06329242535971215,secondary
+hall.contrast.sameC.pairref_wc_minus_Mimosa,0.015576012879640722,2640,-0.06669787890834189,0.10151927553576845,secondary
+hall.contrast.sameC.pairref_wc_minus_TargetScanCNN,-0.012124379838727828,2640,-0.10340579477629415,0.08021915393321409,secondary
+hall.contrast.sameC.seed.pairref_wc_minus_learned,-0.23444857447268708,2239,-0.3296704692911831,-0.13850043519357041,secondary
+hall.contrast.sameC.seed.pairref_wcgu_minus_learned,-0.1703154665107225,2239,-0.261045095908459,-0.08199907191279945,secondary
+hall.contrast.sameC.seed.classic_minus_pairref_wc,0.27656618414763423,2239,0.1859396241296875,0.3661792824397501,secondary
+hall.contrast.sameC.seed.pairref_wc_minus_Manakov,-0.2801115107625509,2239,-0.374929254657524,-0.18632926570337352,secondary
+hall.contrast.sameC.seed.pairref_wc_minus_miRBind2,-0.18878563818282312,2239,-0.2907792218518953,-0.0861406975545495,secondary
+hall.contrast.sameC.seed.pairref_wc_minus_Mimosa,-0.008648092220682302,2239,-0.1060004170997661,0.09226580482994572,secondary
+hall.contrast.sameC.seed.pairref_wc_minus_TargetScanCNN,-0.1488925026636011,2239,-0.25289336682982494,-0.045795028745280165,secondary
+hall.contrast.sameC.3p.pairref_wc_minus_learned,0.0251451137120563,299,-0.0007921016318482491,0.053892756404744904,secondary
+hall.contrast.sameC.3p.pairref_wcgu_minus_learned,0.013607384146921642,299,-0.02876166245430738,0.04687499999999989,secondary
+hall.contrast.sameC.3p.classic_minus_pairref_wc,-0.013440860215053752,299,-0.03660914931278595,0.015724925521350516,secondary
+hall.contrast.sameC.3p.pairref_wc_minus_Manakov,0.0610429155961556,299,0.01434424907687298,0.11587170903184774,secondary
+hall.contrast.sameC.3p.pairref_wc_minus_miRBind2,-0.010752688172043001,299,-0.034482758620689724,0.0,secondary
+hall.contrast.sameC.3p.pairref_wc_minus_Mimosa,0.185483870967742,299,0.1257664119613533,0.24626957576648778,secondary
+hall.contrast.sameC.3p.pairref_wc_minus_TargetScanCNN,0.8953753925206965,299,0.8130339729551055,0.958558813932845,secondary
+hall.contrast.sameC.offset.pairref_wc_minus_learned,-0.047705588368923135,102,-0.15671294150366177,0.08064591781153546,secondary
+hall.contrast.sameC.offset.pairref_wcgu_minus_learned,-0.05679236710586094,102,-0.1649981082726061,0.07143497183819762,secondary
+hall.contrast.sameC.offset.classic_minus_pairref_wc,-0.023852794184461568,102,-0.10229972263534887,0.046797288861895624,secondary
+hall.contrast.sameC.offset.pairref_wc_minus_Manakov,0.009086778736937806,102,-0.06756756756756754,0.10095260989010985,secondary
+hall.contrast.sameC.offset.pairref_wc_minus_miRBind2,-0.10449795547478413,102,-0.26785714285714285,0.08251864876385331,secondary
+hall.contrast.sameC.offset.pairref_wc_minus_Mimosa,-0.1946842344388915,102,-0.37237473530786785,0.0008392094017093349,secondary
+hall.contrast.sameC.offset.pairref_wc_minus_TargetScanCNN,-0.04815992730577001,102,-0.16875202922077923,0.09887744500772386,secondary
+hall.contrast.seed.SPR_minus_RNAduplex,-0.19975419084461643,3431,-0.2671188359235363,-0.1339382840068671,SPR vs predictor
+hall.contrast.seed.SPR_minus_RNAhybrid,-0.19561976144422955,3431,-0.26286460468329936,-0.13017429292555194,SPR vs predictor
+hall.contrast.seed.SPR_minus_miRanda,-0.18097598323662156,3431,-0.24397027070132277,-0.12045992459120775,SPR vs predictor
+hall.contrast.seed.SPR_minus_miRBind2,-0.12925934880722123,3431,-0.20140684968978945,-0.05895446020320413,SPR vs predictor
+hall.contrast.seed.SPR_minus_Manakov,-0.187334784010316,3431,-0.2565891629377784,-0.12136584366014072,SPR vs predictor
+hall.contrast.seed.SPR_minus_Mimosa,0.10910299806576396,3431,0.027986984557450356,0.19077043583302503,SPR vs predictor
+hall.contrast.seed.SPR_minus_TargetScanCNN,-0.09199306898774984,3431,-0.1651279176746578,-0.020771766303378982,SPR vs predictor
+hall.contrast.3p.SPR_minus_RNAduplex,-0.010752688172043001,299,-0.034482758620689724,0.0,SPR vs predictor
+hall.contrast.3p.SPR_minus_RNAhybrid,-0.010752688172043001,299,-0.034482758620689724,0.0,SPR vs predictor
+hall.contrast.3p.SPR_minus_miRanda,0.06182795698924726,299,0.008651430143580122,0.1173469798679782,SPR vs predictor
+hall.contrast.3p.SPR_minus_miRBind2,-0.010752688172043001,299,-0.034482758620689724,0.0,SPR vs predictor
+hall.contrast.3p.SPR_minus_Manakov,0.0610429155961556,299,0.01434424907687298,0.11587170903184774,SPR vs predictor
+hall.contrast.3p.SPR_minus_Mimosa,0.185483870967742,299,0.1257664119613533,0.24626957576648778,SPR vs predictor
+hall.contrast.3p.SPR_minus_TargetScanCNN,0.8953753925206965,299,0.8130339729551055,0.958558813932845,SPR vs predictor
+hall.contrast.offset.SPR_minus_RNAduplex,-0.0029532030895047523,102,-0.084378301056338,0.1018725170954087,SPR vs predictor
+hall.contrast.offset.SPR_minus_RNAhybrid,0.004089050431621999,102,-0.07971207215541168,0.11428571428571432,SPR vs predictor
+hall.contrast.offset.SPR_minus_miRanda,0.07042253521126762,102,-0.008336864406779736,0.16216654966654967,SPR vs predictor
+hall.contrast.offset.SPR_minus_miRBind2,-0.10449795547478413,102,-0.26785714285714285,0.08251864876385331,SPR vs predictor
+hall.contrast.offset.SPR_minus_Manakov,0.009086778736937806,102,-0.06756756756756754,0.10095260989010985,SPR vs predictor
+hall.contrast.offset.SPR_minus_Mimosa,-0.1946842344388915,102,-0.37237473530786785,0.0008392094017093349,SPR vs predictor
+hall.contrast.offset.SPR_minus_TargetScanCNN,-0.04815992730577001,102,-0.16875202922077923,0.09887744500772386,SPR vs predictor
+hall.contrast.overall.SPR_minus_RNAduplex,-0.17802766231716294,3832,-0.23913666265196312,-0.11958749605798978,SPR vs predictor
+hall.contrast.overall.SPR_minus_RNAhybrid,-0.1741495010347609,3832,-0.234140016202037,-0.11679411289766027,SPR vs predictor
+hall.contrast.overall.SPR_minus_miRanda,-0.15147574011715592,3832,-0.20851912039735035,-0.09743713401907024,SPR vs predictor
+hall.contrast.overall.SPR_minus_miRBind2,-0.1119772484127819,3832,-0.1764057851080994,-0.048646626878912885,SPR vs predictor
+hall.contrast.overall.SPR_minus_Manakov,-0.15990290346907987,3832,-0.22247015771893014,-0.10086821685759778,SPR vs predictor
+hall.contrast.overall.SPR_minus_Mimosa,0.11768268353853184,3832,0.04768291105718367,0.18867830537234984,SPR vs predictor
+hall.contrast.overall.SPR_minus_TargetScanCNN,-0.0037822485881651158,3832,-0.0694815060996828,0.060591402129697075,SPR vs predictor

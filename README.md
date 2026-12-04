@@ -23,6 +23,7 @@ pip install -r requirements.txt
 python3 scripts/build_paper_numbers.py   # reads frozen/, writes results/PAPER_NUMBERS.csv (719 rows)
 python3 scripts/verify.py                # compares with expected/PAPER_NUMBERS.csv
 python3 scripts/pairing_loss_reference.py   # post hoc pairing-loss reference (Task 1), checked against expected/
+python3 scripts/revision_analyses.py        # effect detection and the Hall check of the pairing reference (about 1 minute)
 ```
 
 The run takes a few minutes on a laptop, mostly for the bootstraps (B = 10,000 with fixed seeds). Each row of `PAPER_NUMBERS.csv` records a value, its n and 95% CI, the source file, and that file's SHA-256 hash.
@@ -40,6 +41,7 @@ The run takes a few minutes on a laptop, mostly for the bootstraps (B = 10,000 w
 | `frozen/pairing_loss_reference/` | Per-record complementarity counts (no sequences) that the pairing-loss reference uses. |
 | `expected/PAPER_NUMBERS_unpadded.csv` | TargetScanCNN without end padding (Supplementary Section S3). |
 | `scoring/targetscancnn/` | TargetScanCNN scoring, including the padded main run and the unpadded sensitivity run. |
+| `revision_analyses/` | Protocol for the revision analyses (`PROTOCOL.md`), the hashes recorded before any outcome was computed (`PROTOCOL.sha256`), and the analysis scripts. |
 | `scoring/pairing_loss_reference/` | Recomputes the complementarity counts from a locally rebuilt miRVerified cohort. |
 | `scoring/overlap_audit/` | Training-data overlap audit (Supplementary Section S2). |
 | `scoring/original_runs/` | The scripts that produced the frozen scores for the other predictors, plus the miSFIT shortcut audit and the Hall pair construction. Folder names follow the original work directories. |
@@ -57,6 +59,12 @@ The pairing-loss reference was defined after the predictor results were known, s
 ```bash
 python3 scoring/pairing_loss_reference/compute_pairing_counts.py   # compares with frozen/pairing_loss_reference/pairing_counts.csv
 ```
+
+## Revision analyses (protocol fixed in advance)
+
+Two analyses were added after the main analysis: **effect detection** (do predictors change their scores more for Hall site pairs with a reproducible effect than for the 1,208 pairs without one?) and a **check of the pairing-loss reference on Hall** (pairs whose seed-match class does not change). Their pair sets, metrics, bootstrap and decision rules were written into `revision_analyses/PROTOCOL.md` before either was computed. `PROTOCOL.sha256` records the hashes of the protocol and of the sequence features available at that time.
+
+`scripts/revision_analyses.py` recomputes the Hall sequence features from `data/hall/`, checks them against the hashed file, reruns the analyses and compares the results with `expected/REVISION_*.csv`. The output also contains a pre-specified seed-then-pairing rule, which the paper does not report because it did not reach the classical tools. `revision_analyses/mv_seed_class.csv` (seed-match classes only, no sequences) was computed from the locally rebuilt miRVerified cohort.
 
 ## Re-scoring the predictors (full replay)
 
@@ -83,7 +91,7 @@ See `DATA_LICENSES.md` and `THIRD_PARTY_NOTICES.md` for details.
 
 ## Changes
 
-- **v1.0.1:** added the post hoc pairing-loss reference for Task 1 (scripts, per-record counts, expected values) and updated the paper title. No existing number changed.
+- **v1.0.1:** added the post hoc pairing-loss reference for Task 1 (scripts, per-record counts, expected values), the protocol-fixed revision analyses (effect detection; Hall check of the pairing reference), and the updated paper title. No existing number changed.
 - **v1.0.0:** initial release.
 
 ## Citation
