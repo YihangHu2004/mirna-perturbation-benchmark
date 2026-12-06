@@ -68,6 +68,8 @@ Two analyses were added after the main analysis: **effect detection** (do predic
 
 A later check, **not** in the protocol and computed after the effect-detection results were known, is `revision_analyses/run_effectdetection_seedref.py`: a seed-class-change reference and effect detection restricted to pairs whose two sites share a seed-match class (expected values in `expected/REVISION_EFFECTDETECTION_SEEDREF.csv`; Supplementary Section S4 of the paper).
 
+A second post hoc change, also made after the native-scale effect-detection results were known: `revision_analyses/run_effectdetection_rank.py` converts each predictor's site scores (`revision_analyses/hall_site_scores.csv`, means over the 20 contexts) to within-miRNA percentile ranks and uses the AUC of the absolute rank difference. Unlike the protocol's AUC of |ΔS|, this does not depend on the scale on which a predictor reports (probability vs logit); it is the effect-detection metric of the paper. Native-scale and logit-scale values are in the same output (`expected/REVISION_EFFECTDETECTION_RANK.csv`).
+
 ## Re-scoring the predictors (full replay)
 
 Rescoring from raw sequences needs the third-party software and model weights, which this package does not redistribute. Obtain each one from its original provider and check it against the SHA-256 hashes in Supplementary Table S1:
@@ -94,6 +96,7 @@ See `DATA_LICENSES.md` and `THIRD_PARTY_NOTICES.md` for details.
 ## Changes
 
 - **v1.0.1:** added the post hoc pairing-loss reference for Task 1 (scripts, per-record counts, expected values), the protocol-fixed revision analyses (effect detection; Hall check of the pairing reference), a post hoc seed-class check of effect detection, and the updated paper title. No existing number changed.
+- **Unreleased:** rank-scale effect detection (`run_effectdetection_rank.py`, `hall_site_scores.csv`); the Manakov CNN's effect detection is at chance on probabilities but above chance on ranks and logits.
 - **v1.0.0:** initial release.
 - **Note on the miSFIT G·U annotation (all versions):** the G·U status of each substitution, used to build the E2-strict strata, is re-derived from sequence in `scripts/build_paper_numbers.py`, where target position *p* pairs with miR-17 position 24 − *p*. An earlier frozen feature table (`GU_at_pos_*` in `scoring/original_runs/MIRNA_MISFIT_SHORTCUT_AUDIT_R1/`) used the parallel mapping, miRNA position *p*, which is wrong for this antiparallel duplex. That table is kept for the record and the script asserts that it is the parallel mapping; every number in the paper, including the 1,386 E2-strict comparisons in 600 strata, uses the corrected annotation.
 

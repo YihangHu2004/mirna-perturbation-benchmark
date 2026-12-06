@@ -7,7 +7,7 @@
    revision_analyses/PROTOCOL.sha256 (recorded before any outcome was computed).
 2. Runs analysis A (effect detection), B (Hall check of the pairing-loss reference) and C (seed-then-
    pairing rule; not reported in the paper), plus the post hoc seed-class check of effect detection
-   (not in the protocol), and compares results/ with expected/. Exit 1 on any difference.
+   (not in the protocol), the post hoc rank-scale effect detection used in the paper, and compares results/ with expected/. Exit 1 on any difference.
 """
 import importlib.util, os, subprocess, sys
 import numpy as np, pandas as pd
@@ -24,9 +24,9 @@ h = r.groupby(["miRNA", "hall_site_id"]).agg(site_class=("site_class", "first"),
 f = pd.read_csv(os.path.join(RA, "hall_site_features.csv"))
 ok = h.shape == f.shape and np.allclose(h.select_dtypes("number").values, f.select_dtypes("number").values) and (h.hall_site_id == f.hall_site_id).all()
 print("Hall site features: " + ("match the protocol-hashed file" if ok else "MISMATCH"))
-for s in ("run_revision_analyses.py", "run_task1_spr.py", "run_effectdetection_seedref.py"):
+for s in ("run_revision_analyses.py", "run_task1_spr.py", "run_effectdetection_seedref.py", "run_effectdetection_rank.py"):
     subprocess.run([sys.executable, os.path.join(RA, s)], check=True, stdout=subprocess.DEVNULL)
-for fn in ("REVISION_HALL_RESULTS.csv", "REVISION_TASK1_SPR.csv", "REVISION_EFFECTDETECTION_SEEDREF.csv"):
+for fn in ("REVISION_HALL_RESULTS.csv", "REVISION_TASK1_SPR.csv", "REVISION_EFFECTDETECTION_SEEDREF.csv", "REVISION_EFFECTDETECTION_RANK.csv"):
     a = pd.read_csv(os.path.join(H, "expected", fn)); b = pd.read_csv(os.path.join(H, "results", fn))
     m = len(a) == len(b) and (a.key.values == b.key.values).all() and all(
         np.allclose(a[c].astype(float), b[c].astype(float), rtol=0, atol=1e-9, equal_nan=True) for c in ("value", "n", "ci_low", "ci_high"))
