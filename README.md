@@ -66,6 +66,8 @@ Two analyses were added after the main analysis: **effect detection** (do predic
 
 `scripts/revision_analyses.py` recomputes the Hall sequence features from `data/hall/`, checks them against the hashed file, reruns the analyses and compares the results with `expected/REVISION_*.csv`. The output also contains a pre-specified seed-then-pairing rule, which the paper does not report because it did not reach the classical tools. `revision_analyses/mv_seed_class.csv` (seed-match classes only, no sequences) was computed from the locally rebuilt miRVerified cohort.
 
+A later check, **not** in the protocol and computed after the effect-detection results were known, is `revision_analyses/run_effectdetection_seedref.py`: a seed-class-change reference and effect detection restricted to pairs whose two sites share a seed-match class (expected values in `expected/REVISION_EFFECTDETECTION_SEEDREF.csv`; Supplementary Section S4 of the paper).
+
 ## Re-scoring the predictors (full replay)
 
 Rescoring from raw sequences needs the third-party software and model weights, which this package does not redistribute. Obtain each one from its original provider and check it against the SHA-256 hashes in Supplementary Table S1:
@@ -91,7 +93,7 @@ See `DATA_LICENSES.md` and `THIRD_PARTY_NOTICES.md` for details.
 
 ## Changes
 
-- **v1.0.1:** added the post hoc pairing-loss reference for Task 1 (scripts, per-record counts, expected values), the protocol-fixed revision analyses (effect detection; Hall check of the pairing reference), and the updated paper title. No existing number changed.
+- **v1.0.1:** added the post hoc pairing-loss reference for Task 1 (scripts, per-record counts, expected values), the protocol-fixed revision analyses (effect detection; Hall check of the pairing reference), a post hoc seed-class check of effect detection, and the updated paper title. No existing number changed.
 - **v1.0.0:** initial release.
 
 ## Citation
