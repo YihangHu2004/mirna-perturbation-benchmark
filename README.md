@@ -95,8 +95,8 @@ See `DATA_LICENSES.md` and `THIRD_PARTY_NOTICES.md` for details.
 
 ## Changes
 
+- **v1.0.2:** added rank-scale effect detection (`revision_analyses/run_effectdetection_rank.py`, site scores in `revision_analyses/hall_site_scores.csv`), now the paper's effect-detection metric because it does not depend on the scale on which a predictor reports. On this scale the Manakov CNN detects effects (AUC 0.693), whereas on raw probabilities it is at chance (0.470). Native-scale values are unchanged and remain in the output. Also documented the corrected miSFIT G·U annotation.
 - **v1.0.1:** added the post hoc pairing-loss reference for Task 1 (scripts, per-record counts, expected values), the protocol-fixed revision analyses (effect detection; Hall check of the pairing reference), a post hoc seed-class check of effect detection, and the updated paper title. No existing number changed.
-- **Unreleased:** rank-scale effect detection (`run_effectdetection_rank.py`, `hall_site_scores.csv`); the Manakov CNN's effect detection is at chance on probabilities but above chance on ranks and logits.
 - **v1.0.0:** initial release.
 - **Note on the miSFIT G·U annotation (all versions):** the G·U status of each substitution, used to build the E2-strict strata, is re-derived from sequence in `scripts/build_paper_numbers.py`, where target position *p* pairs with miR-17 position 24 − *p*. An earlier frozen feature table (`GU_at_pos_*` in `scoring/original_runs/MIRNA_MISFIT_SHORTCUT_AUDIT_R1/`) used the parallel mapping, miRNA position *p*, which is wrong for this antiparallel duplex. That table is kept for the record and the script asserts that it is the parallel mapping; every number in the paper, including the 1,386 E2-strict comparisons in 600 strata, uses the corrected annotation.
 

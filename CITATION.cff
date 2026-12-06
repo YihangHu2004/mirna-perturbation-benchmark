@@ -14,8 +14,8 @@ authors:
     given-names: Yihang
   - family-names: Liao
     given-names: Caizhi
-version: 1.0.1
-date-released: 2026-12-05
+version: 1.0.2
+date-released: 2026-12-06
 preferred-citation:
   type: article
   title: "Beyond Binding: Defining and Benchmarking Site-Level Perturbation Response in miRNA Target-Site Predictors"
