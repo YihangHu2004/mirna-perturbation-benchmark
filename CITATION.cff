@@ -12,15 +12,17 @@ identifiers:
 authors:
   - family-names: Hu
     given-names: Yihang
-  # add co-authors here
+  - family-names: Liao
+    given-names: Caizhi
 version: 1.0.1
-date-released: 2026-12-02
+date-released: 2026-12-05
 preferred-citation:
   type: article
-  title: "Do miRNA Target-Site Predictors Capture the Functional Effects of Sequence Perturbation? A Reference-Controlled Benchmark"
+  title: "Beyond Binding: Defining and Benchmarking Site-Level Perturbation Response in miRNA Target-Site Predictors"
   authors:
     - family-names: Hu
       given-names: Yihang
-    # add co-authors here
+    - family-names: Liao
+      given-names: Caizhi
   journal: "IEEE Transactions on Computational Biology and Bioinformatics"
   status: submitted

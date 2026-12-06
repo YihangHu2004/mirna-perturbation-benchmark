@@ -1,10 +1,10 @@
 # miRNA target-site perturbation benchmark
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24747042.svg)](https://doi.org/10.5281/zenodo.24747042)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24747041.svg)](https://doi.org/10.5281/zenodo.24747041)
 
 Code and frozen results for:
 
-> *Do miRNA Target-Site Predictors Capture the Functional Effects of Sequence Perturbation? A Reference-Controlled Benchmark.* Submitted to IEEE Transactions on Computational Biology and Bioinformatics.
+> *Beyond Binding: Defining and Benchmarking Site-Level Perturbation Response in miRNA Target-Site Predictors.* Submitted to IEEE Transactions on Computational Biology and Bioinformatics.
 
 The benchmark asks how a predictor's score changes between a wild-type (WT) miRNA target site and a mutant (MUT) site, ΔS = S(WT) − S(MUT). It compares that change with measured functional effects in three experimental resources:
 
