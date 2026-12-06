@@ -95,6 +95,7 @@ See `DATA_LICENSES.md` and `THIRD_PARTY_NOTICES.md` for details.
 
 - **v1.0.1:** added the post hoc pairing-loss reference for Task 1 (scripts, per-record counts, expected values), the protocol-fixed revision analyses (effect detection; Hall check of the pairing reference), a post hoc seed-class check of effect detection, and the updated paper title. No existing number changed.
 - **v1.0.0:** initial release.
+- **Note on the miSFIT G·U annotation (all versions):** the G·U status of each substitution, used to build the E2-strict strata, is re-derived from sequence in `scripts/build_paper_numbers.py`, where target position *p* pairs with miR-17 position 24 − *p*. An earlier frozen feature table (`GU_at_pos_*` in `scoring/original_runs/MIRNA_MISFIT_SHORTCUT_AUDIT_R1/`) used the parallel mapping, miRNA position *p*, which is wrong for this antiparallel duplex. That table is kept for the record and the script asserts that it is the parallel mapping; every number in the paper, including the 1,386 E2-strict comparisons in 600 strata, uses the corrected annotation.
 
 ## Citation
 
