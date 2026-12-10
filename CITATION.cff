@@ -24,5 +24,8 @@ preferred-citation:
       given-names: Yihang
     - family-names: Liao
       given-names: Caizhi
-  journal: "IEEE Transactions on Computational Biology and Bioinformatics"
-  status: submitted
+  journal: "bioRxiv"
+  status: preprint
+  year: 2026
+  doi: 10.64898/2026.12.09.772473
+  url: "https://doi.org/10.64898/2026.12.09.772473"

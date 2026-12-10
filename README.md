@@ -4,7 +4,7 @@
 
 Code and frozen results for:
 
-> *Beyond Binding: Defining and Benchmarking Site-Level Perturbation Response in miRNA Target-Site Predictors.* Submitted to IEEE Transactions on Computational Biology and Bioinformatics.
+> Y. Hu and C. Liao. *Beyond Binding: Defining and Benchmarking Site-Level Perturbation Response in miRNA Target-Site Predictors.* bioRxiv preprint, 2026. [doi:10.64898/2026.12.09.772473](https://doi.org/10.64898/2026.12.09.772473)
 
 The benchmark asks how a predictor's score changes between a wild-type (WT) miRNA target site and a mutant (MUT) site, ΔS = S(WT) − S(MUT). It compares that change with measured functional effects in three experimental resources:
 
@@ -102,4 +102,10 @@ See `DATA_LICENSES.md` and `THIRD_PARTY_NOTICES.md` for details.
 
 ## Citation
 
-Please cite the paper (see `CITATION.cff`) and the original data resources and predictors listed in it. The archived code is on Zenodo: version 1.0.0 is [10.5281/zenodo.24747042](https://doi.org/10.5281/zenodo.24747042), and [10.5281/zenodo.24747041](https://doi.org/10.5281/zenodo.24747041) always resolves to the latest version.
+Please cite the paper and the original data resources and predictors listed in it:
+
+```
+Y. Hu and C. Liao, "Beyond Binding: Defining and Benchmarking Site-Level Perturbation Response in miRNA Target-Site Predictors," bioRxiv, 2026. doi:10.64898/2026.12.09.772473
+```
+
+Machine-readable metadata are in `CITATION.cff`. The archived code is on Zenodo: version 1.0.0 is [10.5281/zenodo.24747042](https://doi.org/10.5281/zenodo.24747042), and [10.5281/zenodo.24747041](https://doi.org/10.5281/zenodo.24747041) always resolves to the latest version.
